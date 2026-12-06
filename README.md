@@ -4,9 +4,9 @@ I'm Justin. A Nanotechnology and AI Engineer based in Canada.
 
 **Experience**
 
-- **AI/ML Engineer** @ GoNano - AI/ML engineering for assessing the replacement risk of roofs based on FTIR data
+- **AI/ML R&D Engineer** @ GoNano - AI/ML engineering for assessing the replacement risk of roofs based on FTIR data
 - **Software Engineer** @ DiaMonTech AG - Worked on the first non-invasive blood glucose sensor
-- **Embedded Software Engineer** @ AeroCardia Inc., Built an initial prototype for a take home cardiologist
+- **Embedded Systems / R&D Engineer** @ AeroCardia Inc., Built an initial prototype for a take home cardiologist
 - **Data Analyst & Data Scientist** @ Purolator Inc., Optimized warehouse-level EV fleet operations
 
 **I've worked on:**
